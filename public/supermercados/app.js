@@ -5,7 +5,7 @@
 // arquivo existir. Vazio = mostra o placeholder identificado.
 const VIDEOS = {
   infra: "", nuvem: "", backup: "", checklist: "",
-  visao: "", "quem-somos": "", suporte: "",
+  visao: "", suporte: "",
 };
 
 // Canais oficiais (mesmos de src/data/contact.ts do site).

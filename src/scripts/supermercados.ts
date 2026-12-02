@@ -6,7 +6,7 @@
 // quando o arquivo existir. Vazio = mostra o placeholder identificado.
 const VIDEOS: Record<string, string> = {
   infra: "", nuvem: "", backup: "", checklist: "",
-  visao: "", "quem-somos": "", suporte: "",
+  visao: "", suporte: "",
 };
 
 // Canais oficiais, os mesmos de src/data/contact.ts.
