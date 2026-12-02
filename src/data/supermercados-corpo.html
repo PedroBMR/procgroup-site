@@ -1,0 +1,842 @@
+<div class="sm">
+<!-- ícones (linha, 24px) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+  </defs>
+  <symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4" y="4" width="16" height="6" rx="1"/><rect x="4" y="14" width="16" height="6" rx="1"/><path d="M8 7h.01M8 17h.01M12 7h4M12 17h4"/></symbol>
+  <symbol id="i-net" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5m0 0-5.5 5.5M12 12l5.5 5.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4" stroke-linecap="round"/></symbol>
+  <symbol id="i-wall" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 10h18M3 15h18M9 5v5M15 10v5M9 15v4"/></symbol>
+  <symbol id="i-bug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="8" y="7" width="8" height="12" rx="4"/><path d="M12 7V4M9 4l1.5 3M15 4l-1.5 3M4 11h4M16 11h4M4 16h4M16 16h4M12 11v8"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="12" cy="5" rx="7" ry="3"/><path d="M5 5v14c0 1.7 3.1 3 7 3s7-1.3 7-3V5M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/><path d="M19 20c0 1.2-2 2-5 2"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6 9.6 4.2 4.2 0 0 0 7 18z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="7" width="14" height="10" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16v-3l2.2-5h13.6L21 13v3H3zM6 13h12"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 2.7-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.9 0 5 1.9 5 4.8"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="6" width="12" height="10" rx="1"/><path d="M14 9h4l3 4v3h-7"/><circle cx="6" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 4v16h16M8 16v-5M12 16V8M16 16v-3"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 20h18M5 20l2-8h10l2 8M9 12V7h6v5"/></symbol>
+  <symbol id="i-pos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="4" y="3" width="16" height="10" rx="1"/><path d="M7 13v4h10v-4M3 21h18M8 7h8"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></symbol>
+  <symbol id="i-app" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 20l1.4-4A8 8 0 1 1 8.6 19z"/><path d="M9 11h.01M12 11h.01M15 11h.01" stroke-linecap="round"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+  <symbol id="i-cog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3l10 18H2zM12 10v4M12 17.5v.01"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></symbol>
+  <symbol id="i-helmet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 16a8 8 0 0 1 16 0zM2 16h20v2H2zM12 8v4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<!-- ============ NAVEGAÇÃO ============ -->
+<header class="nav">
+  <div class="wrap">
+    <a class="nav-logo" href="/" aria-label="PROC GROUP — início"><img src="/brand/logo-white.png" alt="PROC GROUP" width="95" height="30"></a>
+    <span class="nav-seg">Supermercados</span>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#inicio" data-nav="inicio">Início</a>
+      <a href="#solucoes" data-nav="solucoes">Soluções</a>
+      <a href="#visao" data-nav="visao">Visão Computacional</a>
+      <a href="#quem-somos" data-nav="quem-somos">Quem Somos</a>
+      <a href="#suporte" data-nav="suporte">Suporte 24/7</a>
+    </nav>
+    <div class="nav-cta"><a class="btn btn-red" href="#contato">Falar com especialista</a></div>
+    <button class="nav-burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Menu">
+  <a href="#inicio">Início</a>
+  <a href="#solucoes">Catálogo <small>7 soluções</small></a>
+  <a href="#infraestrutura">Infraestrutura de TI</a>
+  <a href="#nuvem">Nuvem do ERP</a>
+  <a href="#backup">Backup</a>
+  <a href="#checklist">Checklist de Abertura</a>
+  <a href="#visao">Visão Computacional</a>
+  <a href="#quem-somos">Quem Somos</a>
+  <a href="#suporte">Suporte 24/7</a>
+</nav>
+
+
+<!-- ============ 1. INÍCIO ============ -->
+<section class="sm-pg" id="inicio" aria-label="Apresentação">
+  <div class="hero">
+    <div class="hero-bg">
+      <!-- Foto real de supermercado: salve como img/hero-supermercado.webp (1920px+). Sem o arquivo, o fundo fica só com a grade. -->
+      <img src="/supermercados/img/hero-supermercado.webp" alt="" onerror="this.remove()">
+    </div>
+    <div class="gridbg"></div>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">PROC GROUP · Supermercados</span>
+          <h1 style="margin-top:18px">Tecnologia que acompanha <span class="red">o ritmo do supermercado.</span></h1>
+          <p class="lead">A Proc Group é especialista em soluções de tecnologia para redes supermercadistas. Desde 2014, sustentamos a infraestrutura de TI, protegemos dados, hospedamos sistemas e desenvolvemos soluções inteligentes para operações de varejo.</p>
+          <div class="btns">
+            <a class="btn btn-red" href="#solucoes">Conheça nossas soluções <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-ghost" href="#contato">Fale com um especialista</a>
+          </div>
+        </div>
+        <div class="store rv" aria-hidden="true">
+          <svg viewBox="0 0 560 560">
+            <defs><radialGradient id="glow"><stop offset="0" stop-color="#E2081D" stop-opacity=".35"/><stop offset="1" stop-color="#E2081D" stop-opacity="0"/></radialGradient></defs>
+            <rect x="40" y="70" width="480" height="440" rx="18" fill="rgba(11,23,48,.55)" stroke="#1d2b4a" stroke-width="1.5"/>
+            <!-- zonas -->
+            <rect x="60" y="90" width="150" height="90" rx="8" fill="none" stroke="#1d2b4a"/><text class="lbl" x="72" y="112">Padaria</text>
+            <rect x="350" y="90" width="150" height="90" rx="8" fill="none" stroke="#1d2b4a"/><text class="lbl" x="362" y="112">Açougue</text>
+            <rect x="60" y="200" width="90" height="170" rx="8" fill="none" stroke="#1d2b4a"/><text class="lbl" x="70" y="222">Hortifruti</text>
+            <g fill="#111f3d" stroke="#1d2b4a"><rect x="175" y="205" width="20" height="150" rx="3"/><rect x="215" y="205" width="20" height="150" rx="3"/><rect x="255" y="205" width="20" height="150" rx="3"/><rect x="295" y="205" width="20" height="150" rx="3"/><rect x="335" y="205" width="20" height="150" rx="3"/></g>
+            <text class="lbl" x="196" y="376">Corredores</text>
+            <rect x="400" y="205" width="100" height="90" rx="8" fill="rgba(226,8,29,.08)" stroke="#E2081D" stroke-opacity=".6"/><text class="lbl" x="412" y="226">CPD · Servidor</text>
+            <circle cx="450" cy="262" r="46" fill="url(#glow)"/>
+            <!-- rede -->
+            <path class="wire" d="M450 290 V400 H92 M140 400v12 M188 400v12 M236 400v12 M284 400v12 M332 400v12 M380 400v12 M92 400v12" fill="none"/>
+            <path class="wire" d="M420 250 H330 V160 H200 M330 160 H380" fill="none"/>
+            <path class="wire" d="M480 205 V40" fill="none"/>
+            <!-- nuvem / matriz -->
+            <g transform="translate(446 6)"><path d="M14 34h40a12 12 0 0 0 2-24A16 16 0 0 0 26 8a12 12 0 0 0-12 26z" fill="#0B1730" stroke="#3fd0ff" stroke-width="1.4"/></g>
+            <text class="lbl" x="360" y="30">Nuvem · Matriz</text>
+            <!-- nós -->
+            <rect class="node r" x="432" y="244" width="36" height="36" rx="6"/><path d="M440 254h20M440 262h20M440 270h20" stroke="#ff2a3d" stroke-width="1.4"/>
+            <circle class="node" cx="200" cy="160" r="9"/><circle class="node" cx="380" cy="160" r="9"/>
+            <text class="lbl" x="150" y="146" style="font-size:9px">Balança</text><text class="lbl" x="392" y="146" style="font-size:9px">Balança</text>
+            <g><rect class="node" x="78" y="412" width="30" height="22" rx="4"/><rect class="node" x="126" y="412" width="30" height="22" rx="4"/><rect class="node" x="174" y="412" width="30" height="22" rx="4"/><rect class="node" x="222" y="412" width="30" height="22" rx="4"/><rect class="node" x="270" y="412" width="30" height="22" rx="4"/><rect class="node" x="318" y="412" width="30" height="22" rx="4"/><rect class="node" x="366" y="412" width="30" height="22" rx="4"/></g>
+            <g fill="#4dff9a"><circle cx="102" cy="418" r="2.4"/><circle cx="150" cy="418" r="2.4"/><circle cx="198" cy="418" r="2.4"/><circle cx="246" cy="418" r="2.4"/><circle cx="294" cy="418" r="2.4"/><circle cx="342" cy="418" r="2.4"/><circle cx="390" cy="418" r="2.4"/></g>
+            <text class="lbl" x="78" y="462">Frente de caixas · PDVs</text>
+            <!-- câmeras -->
+            <g><circle class="pulse" cx="56" cy="86" r="6"/><circle cx="56" cy="86" r="4" fill="#ff2a3d"/><circle class="pulse" cx="504" cy="86" r="6" style="animation-delay:.6s"/><circle cx="504" cy="86" r="4" fill="#ff2a3d"/><circle class="pulse" cx="56" cy="494" r="6" style="animation-delay:1.2s"/><circle cx="56" cy="494" r="4" fill="#ff2a3d"/><circle class="pulse" cx="504" cy="494" r="6" style="animation-delay:1.8s"/><circle cx="504" cy="494" r="4" fill="#ff2a3d"/><circle class="pulse" cx="265" cy="190" r="6" style="animation-delay:.9s"/><circle cx="265" cy="190" r="4" fill="#ff2a3d"/></g>
+            <text class="lbl" x="420" y="494" style="font-size:9px">● Câmeras</text>
+          </svg>
+        </div>
+      </div>
+      <div class="trust rv">
+        <div><b>2014</b><span>No mercado de tecnologia desde 2014</span></div>
+        <div><b>Varejo</b><span>Especialização em redes supermercadistas</span></div>
+        <div><b>24/7</b><span>Suporte técnico especializado</span></div>
+        <div><b>Infra · Cloud · IA</b><span>Da sustentação à inteligência</span></div>
+        <div><b>Própria</b><span>Plataforma de visão computacional</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec alt">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">Por que importa</span>
+        <h2 style="margin:16px 0 20px">No supermercado, a tecnologia não pode parar.</h2>
+        <p class="lead">O ERP, os PDVs, as balanças, a comunicação entre lojas, os servidores, a rede e os sistemas de gestão são fundamentais para que cada unidade funcione, os clientes sejam atendidos e o negócio continue operando.</p>
+      </div>
+      <div class="grid rv" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))">
+        <div class="item"><div class="ico"><svg><use href="#i-app"/></svg></div><h3>ERP</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-pos"/></svg></div><h3>PDVs</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-scale"/></svg></div><h3>Balanças</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-net"/></svg></div><h3>Lojas e matriz</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-server"/></svg></div><h3>Servidores</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-link"/></svg></div><h3>Rede e links</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Duas frentes, um parceiro</span>
+        <h2>Sustentamos a operação. E transformamos imagens em inteligência.</h2>
+      </div>
+      <div class="grid g3">
+        <a class="item rv" href="#infraestrutura">
+          <div class="ico"><svg><use href="#i-server"/></svg></div>
+          <h3>Infraestrutura que sustenta</h3>
+          <p>Cuidamos da infraestrutura de TI, da hospedagem do ERP e do backup que mantêm cada loja funcionando.</p>
+          <span class="c-go">Ver infraestrutura <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="item rv" href="#visao">
+          <div class="ico"><svg><use href="#i-eye"/></svg></div>
+          <h3>Inteligência que enxerga</h3>
+          <p>Tecnologia própria de visão computacional e IA que transforma as imagens das câmeras em dados para a gestão, os processos e a segurança.</p>
+          <span class="c-go">Ver visão computacional <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="item rv" href="#suporte">
+          <div class="ico"><svg><use href="#i-headset"/></svg></div>
+          <h3>Gente que acompanha</h3>
+          <p>Equipe especializada e suporte técnico 24/7 para os ambientes de TI e de nuvem, conforme o modelo contratado.</p>
+          <span class="c-go">Ver suporte <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+      <div class="btns rv" style="margin-top:40px"><a class="btn btn-red" href="#solucoes">Ver todas as soluções <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ 2. CATÁLOGO ============ -->
+<section class="sm-pg" id="solucoes" aria-label="Catálogo de soluções">
+  <section class="sec sub-hero" style="padding-bottom:40px">
+    <div class="gridbg"></div>
+    <div class="wrap">
+      <span class="eyebrow">Catálogo · Supermercados</span>
+      <h2 class="h1x" style="margin:16px 0 18px;max-width:none">Escolha por onde começar.</h2>
+      <p class="lead">Sete frentes para manter suas lojas funcionando e transformar a operação em informação. Toque em uma solução para ver como ela funciona.</p>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:0">
+    <div class="wrap mosaic">
+      <a class="c rv" href="#infraestrutura">
+        <div class="c-media"><div class="vslot" data-video="infra" aria-label="Vídeo: infraestrutura de TI">
+          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><g fill="#0B1730" stroke="#1d2b4a"><rect x="40" y="30" width="60" height="120" rx="4"/><rect x="130" y="30" width="60" height="120" rx="4"/><rect x="220" y="30" width="60" height="120" rx="4"/></g><g fill="#3fd0ff"><circle cx="52" cy="45" r="2"/><circle cx="52" cy="65" r="2"/><circle cx="142" cy="45" r="2"/><circle cx="232" cy="65" r="2"/><circle cx="232" cy="85" r="2"/></g><g fill="#4dff9a"><circle cx="52" cy="85" r="2"/><circle cx="142" cy="85" r="2"/><circle cx="232" cy="45" r="2"/></g><path d="M0 160h320" stroke="#1d2b4a"/></svg>
+          <div class="scan"></div><span class="tag"><i></i>Vídeo demonstrativo · em breve</span></div></div>
+        <div class="c-body"><span class="c-num">01</span><h3>Infraestrutura de TI para Supermercados</h3><p>Sustentação, monitoramento e gestão da infraestrutura que mantém sua operação funcionando.</p><span class="c-go">Conhecer <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="c rv" href="#nuvem">
+        <div class="c-media"><div class="vslot" data-video="nuvem" aria-label="Vídeo: hospedagem do ERP">
+          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><path d="M110 120h100a26 26 0 0 0 4-52 38 38 0 0 0-72-6 28 28 0 0 0-32 58z" fill="#0B1730" stroke="#3fd0ff" stroke-width="1.5"/><path d="M160 120v40M120 160h80" stroke="#1d2b4a" stroke-width="2"/><text x="160" y="100" text-anchor="middle" fill="#fff" font-family="Barlow Condensed,Arial" font-weight="800" font-size="18">ERP</text></svg>
+          <div class="scan"></div><span class="tag"><i></i>Vídeo demonstrativo · em breve</span></div></div>
+        <div class="c-body"><span class="c-num">02</span><h3>Hospedagem em Nuvem do ERP</h3><p>Seu ERP em uma infraestrutura segura, gerenciada e preparada para acompanhar o crescimento da operação.</p><span class="c-go">Conhecer <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="c rv" href="#backup">
+        <div class="c-media"><div class="vslot" data-video="backup" aria-label="Vídeo: backup">
+          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><g fill="none" stroke-width="1.5"><path d="M160 40l70 30-70 30-70-30z" stroke="#E2081D" fill="rgba(226,8,29,.12)"/><path d="M90 92l70 30 70-30" stroke="#3fd0ff"/><path d="M90 114l70 30 70-30" stroke="#1d2b4a"/></g></svg>
+          <div class="scan"></div><span class="tag"><i></i>Vídeo demonstrativo · em breve</span></div></div>
+        <div class="c-body"><span class="c-num">03</span><h3>Backup Local e em Nuvem</h3><p>Mais proteção para os dados, arquivos, sistemas e informações que sua rede não pode perder.</p><span class="c-go">Conhecer <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="c rv" href="#checklist">
+        <div class="c-media"><div class="vslot" data-video="checklist" aria-label="Vídeo: checklist de abertura">
+          <svg class="art" viewBox="0 0 320 180" aria-hidden="true"><g font-family="Space Grotesk,Arial" font-size="11" fill="#c9d2e3"><rect x="70" y="30" width="180" height="120" rx="8" fill="#0B1730" stroke="#1d2b4a"/><text x="86" y="56">PDV 01</text><text x="86" y="80">Balanças</text><text x="86" y="104">Link</text><text x="86" y="128">Servidor</text></g><g fill="#4dff9a"><circle cx="230" cy="52" r="4"/><circle cx="230" cy="76" r="4"/><circle cx="230" cy="100" r="4"/></g><circle cx="230" cy="124" r="4" fill="#ffc94d"/></svg>
+          <div class="scan"></div><span class="tag"><i></i>Vídeo demonstrativo · em breve</span></div></div>
+        <div class="c-body"><span class="c-num">04</span><h3>Checklist Inteligente de Abertura</h3><p>Verifique se os sistemas e equipamentos estão preparados antes de abrir a loja.</p><span class="c-go">Conhecer <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="c wide rv" href="#visao">
+        <div class="c-media"><div class="vslot" data-video="visao" aria-label="Vídeo: visão computacional">
+          <svg class="art" viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="h1"><stop offset="0" stop-color="#ff2a3d" stop-opacity=".55"/><stop offset=".5" stop-color="#ffc94d" stop-opacity=".2"/><stop offset="1" stop-color="#3fd0ff" stop-opacity="0"/></radialGradient></defs><path d="M0 320L250 140h140L640 320z" fill="#0d1830"/><path d="M0 0h240v140L0 320z" fill="#0f1c38"/><path d="M640 0H400v140l240 180z" fill="#0f1c38"/><g stroke="#1d2b4a"><path d="M0 60l240 40M0 130l240 20M0 200l240 0M640 60L400 100M640 130l-240 20M640 200H400"/></g><ellipse cx="330" cy="250" rx="160" ry="50" fill="url(#h1)"/><g class="walk"><rect x="0" y="170" width="44" height="100" fill="none" stroke="#3fd0ff" stroke-width="1.6"/><circle cx="22" cy="190" r="10" fill="#26385e"/><rect x="10" y="202" width="24" height="60" rx="8" fill="#26385e"/></g><g class="walk b"><rect x="0" y="160" width="40" height="92" fill="none" stroke="#3fd0ff" stroke-width="1.6"/><circle cx="20" cy="178" r="9" fill="#26385e"/><rect x="9" y="189" width="22" height="56" rx="8" fill="#26385e"/></g><rect x="420" y="40" width="200" height="60" rx="6" fill="rgba(6,10,20,.8)" stroke="#1d2b4a"/><text x="436" y="66" fill="#93a0b8" font-family="Space Grotesk,Arial" font-size="12">FLUXO · ÁREA PROMOCIONAL</text><text x="436" y="88" fill="#fff" font-family="Barlow Condensed,Arial" font-weight="800" font-size="20">MAPA DE CALOR</text></svg>
+          <div class="scan"></div><span class="tag"><i></i>Vídeo demonstrativo · em breve</span></div></div>
+        <div class="c-body"><span class="c-num">05 · Plataforma Proc</span><h3>Visão Computacional e Video Analytics</h3><p>Transforme imagens das câmeras em inteligência comercial, operacional e de segurança.</p><span class="c-go">Conhecer <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="c big rv" href="#quem-somos">
+        <div class="c-media"><img src="/supermercados/img/sede.webp" alt="Sede da PROC GROUP em Pato Branco, PR" loading="lazy"></div>
+        <div class="c-body"><span class="c-num">06</span><h3>Quem Somos</h3><p>Conheça a Proc, nossa experiência, equipe, estrutura e especialização no segmento.</p><span class="c-go">Conhecer <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="c big rv" href="#suporte">
+        <div class="c-media"><div class="vslot" data-video="suporte" aria-label="Vídeo: suporte técnico">
+          <svg class="art" viewBox="0 0 320 160" aria-hidden="true"><circle cx="160" cy="80" r="52" fill="none" stroke="#1d2b4a" stroke-width="6"/><circle cx="160" cy="80" r="52" fill="none" stroke="#E2081D" stroke-width="6" stroke-dasharray="240 400" class="spin"/><text x="160" y="92" text-anchor="middle" fill="#fff" font-family="Barlow Condensed,Arial" font-weight="800" font-size="34">24/7</text></svg>
+          <div class="scan"></div><span class="tag"><i></i>Vídeo demonstrativo · em breve</span></div></div>
+        <div class="c-body"><span class="c-num">07</span><h3>Suporte Técnico 24/7</h3><p>Conte com uma equipe especializada para acompanhar e apoiar sua operação.</p><span class="c-go">Conhecer <svg class="arr" width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+      </a>
+    </div>
+  </section>
+</section>
+
+<!-- ============ 3. INFRAESTRUTURA ============ -->
+<section class="sm-pg" id="infraestrutura" aria-label="Infraestrutura de TI">
+  <div class="hero sub-hero">
+    <div class="hero-bg"><img src="/supermercados/img/infra.webp" alt=""></div>
+    <div class="wrap">
+      <span class="eyebrow">01 · Infraestrutura de TI</span>
+      <h2 class="h1x" style="margin:16px 0 0">A tecnologia que sustenta o funcionamento de cada loja.</h2>
+      <p class="lead">Quando a tecnologia falha, o supermercado sente. PDVs, ERP, balanças, servidores, redes, links e sistemas precisam estar disponíveis para que as vendas, o atendimento e toda a operação continuem funcionando.</p>
+      <div class="btns"><a class="btn btn-red" data-wa="Olá! Vi a apresentação para supermercados e quero falar sobre a infraestrutura de TI das minhas lojas.">Falar sobre minha infraestrutura</a></div>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">Sustentação e governança</span>
+        <h2 style="margin:16px 0 20px">Ambientes estáveis, seguros e disponíveis.</h2>
+        <p class="lead">A Proc atua na sustentação e governança da infraestrutura de TI de redes supermercadistas, com monitoramento, gerenciamento e suporte técnico especializado.</p>
+        <p class="muted" style="margin-top:14px">Trabalhamos junto com o TI interno, agregando capacidade, ou assumimos o ambiente de ponta a ponta. Você escolhe o modelo.</p>
+      </div>
+      <div class="video rv"><div class="vslot" data-video="infra" aria-label="Vídeo: infraestrutura de TI"><div class="scan"></div><div class="spec"><div class="play"></div><b>Vídeo demonstrativo</b><span>15 a 45 s · sem áudio · em loop. Espaço reservado para o vídeo de infraestrutura.</span></div></div></div>
+    </div>
+  </section>
+
+  <section class="sec alt">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">O que cuidamos</span><h2>Tudo o que mantém a loja vendendo.</h2></div>
+      <div class="grid">
+        <div class="item rv"><div class="ico"><svg><use href="#i-layers"/></svg></div><h3>Sustentação dos ambientes</h3><p>Ambientes locais, em nuvem ou híbridos sob gestão contínua.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-server"/></svg></div><h3>Servidores</h3><p>Administração de Windows Server, Linux, virtualização e storage.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-net"/></svg></div><h3>Redes e conectividade</h3><p>Switches, roteadores, Wi-Fi corporativo e comunicação entre lojas e matriz.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-wall"/></svg></div><h3>Firewall corporativo</h3><p>Controle de tráfego, VPN e segmentação de rede.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-bug"/></svg></div><h3>Antivírus</h3><p>Gestão centralizada da proteção dos equipamentos.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-shield"/></svg></div><h3>Segurança cibernética</h3><p>Políticas de acesso, hardening e proteção contra malware e ransomware.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-db"/></svg></div><h3>Backup</h3><p>Rotinas de cópia local e em nuvem. <a class="red" href="#backup">Ver backup →</a></p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-pulse"/></svg></div><h3>Monitoramento proativo</h3><p>Nossa equipe acompanha servidores, links, serviços e bancos de dados 24/7.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-cpu"/></svg></div><h3>Hardware e equipamentos</h3><p>Fornecimento de computadores, servidores e equipamentos, com gestão de ativos.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-key"/></svg></div><h3>Licenciamento Microsoft</h3><p>Licenças adequadas ao ambiente e à operação.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-headset"/></svg></div><h3>Suporte especializado</h3><p>Atendimento técnico 24/7 conforme o modelo contratado. <a class="red" href="#suporte">Ver suporte →</a></p></div>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============ 4. NUVEM ============ -->
+<section class="sm-pg" id="nuvem" aria-label="Hospedagem em Nuvem do ERP">
+  <div class="hero sub-hero">
+    <div class="hero-bg"><img src="/supermercados/img/datacenter.webp" alt=""></div>
+    <div class="wrap">
+      <span class="eyebrow">02 · Hospedagem em Nuvem</span>
+      <h2 class="h1x" style="margin:16px 0 0">Seu ERP precisa acompanhar o ritmo de todas as lojas.</h2>
+      <p class="lead">Hospedagem em nuvem preparada para supermercados que dependem do ERP para administrar vendas, estoque, compras, financeiro e toda a operação.</p>
+      <div class="btns"><a class="btn btn-red" data-wa="Olá! Quero conversar sobre hospedar o ERP do meu supermercado com a Proc.">Quero hospedar meu ERP com a Proc</a></div>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">O coração da operação</span>
+        <h2 style="margin:16px 0 20px">Quando o ERP para, a rede inteira sente.</h2>
+        <p>Compras, vendas, estoque, fiscal, financeiro, preços, cadastro de produtos e informações gerenciais dependem de um ambiente estável, seguro e disponível.</p>
+        <p class="muted">Lentidão, indisponibilidade ou problemas de infraestrutura podem atingir diferentes áreas e unidades da rede. A Proc hospeda e gerencia ambientes em nuvem dimensionados para o ERP e as aplicações do supermercado.</p>
+      </div>
+      <div class="video rv"><div class="vslot" data-video="nuvem" aria-label="Vídeo: hospedagem do ERP"><div class="scan"></div><div class="spec"><div class="play"></div><b>Vídeo demonstrativo</b><span>Espaço reservado para o vídeo de hospedagem em nuvem.</span></div></div></div>
+    </div>
+  </section>
+
+  <section class="sec alt">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Onde seu ERP roda</span><h2>Duas estruturas. A mesma gestão Proc.</h2></div>
+      <div class="clouds">
+        <div class="cloud rv"><span class="eyebrow">Datacenter próprio</span><h3 style="margin-top:12px">Proc Cloud</h3><p>Infraestrutura própria da Proc, em Pato Branco (PR), com gestão técnica da nossa equipe.</p></div>
+        <div class="cloud rv"><span class="eyebrow">Projetos corporativos</span><h3 style="margin-top:12px">Oracle Cloud Infrastructure</h3><p>Infraestrutura OCI para projetos corporativos, com a Proc na gestão técnica do ambiente.</p></div>
+      </div>
+      <div class="grid rv" style="margin-top:16px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))">
+        <div class="item"><div class="ico"><svg><use href="#i-trend"/></svg></div><h3>Performance</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-check"/></svg></div><h3>Disponibilidade</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-shield"/></svg></div><h3>Segurança</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-layers"/></svg></div><h3>Escalabilidade</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-pulse"/></svg></div><h3>Monitoramento 24/7</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-db"/></svg></div><h3>Backup</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-cog"/></svg></div><h3>Gestão especializada</h3></div>
+        <div class="item"><div class="ico"><svg><use href="#i-headset"/></svg></div><h3>Suporte técnico</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Como implantamos</span><h2>Do dimensionamento à evolução.</h2></div>
+      <ol class="flow dense rv">
+        <li><b>01</b><strong>Dimensionamento</strong></li><li><b>02</b><strong>Implantação</strong></li><li><b>03</b><strong>Gerenciamento</strong></li><li><b>04</b><strong>Monitoramento</strong></li>
+        <li><b>05</b><strong>Segurança</strong></li><li><b>06</b><strong>Backup</strong></li><li><b>07</b><strong>Suporte</strong></li><li><b>08</b><strong>Evolução</strong></li>
+      </ol>
+      <div class="rv" style="margin-top:48px;padding:32px;border:1px solid var(--line);border-radius:14px;background:rgba(11,23,48,.6);display:grid;gap:16px">
+        <h3 style="font-size:clamp(1.6rem,3vw,2.2rem)">Mais do que hospedar. Gerenciar.</h3>
+        <p class="muted" style="max-width:70ch">A Proc cuida da infraestrutura, monitoramento, gerenciamento, segurança e suporte técnico do ambiente hospedado, conforme o escopo contratado.</p>
+        <div class="btns"><a class="btn btn-red" data-wa="Olá! Quero conversar sobre hospedar o ERP do meu supermercado com a Proc.">Quero hospedar meu ERP com a Proc</a></div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ 5. BACKUP ============ -->
+<section class="sm-pg" id="backup" aria-label="Backup Local e em Nuvem">
+  <div class="hero sub-hero">
+    <div class="gridbg"></div>
+    <div class="wrap">
+      <span class="eyebrow">03 · Backup Local e em Nuvem</span>
+      <h2 class="h1x" style="margin:16px 0 0">Seus dados são essenciais. A proteção deles também.</h2>
+      <p class="lead">Proteja os arquivos, sistemas e informações que sustentam sua operação com estratégias de backup local e em nuvem.</p>
+      <div class="btns"><a class="btn btn-red" data-wa="Olá! Quero proteger os dados do meu supermercado com backup local e em nuvem.">Quero proteger os dados do meu supermercado</a></div>
+    </div>
+  </div>
+
+  <section class="sec alt">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">O risco</span>
+        <h2 style="margin:16px 0 20px">Uma falha não pode apagar a história da empresa.</h2>
+        <p>Cadastros, documentos, relatórios, arquivos fiscais, informações financeiras e dados de sistemas são fundamentais para a continuidade da empresa.</p>
+        <p class="muted">Falhas de equipamento, exclusões acidentais, incidentes de segurança e ataques podem comprometer informações importantes. O backup cria camadas adicionais de proteção e apoia a recuperação quando necessário.</p>
+      </div>
+      <div class="pipe rv" aria-label="Fluxo do backup">
+        <div class="st">Dados do supermercado<small>Servidores, sistemas e arquivos</small></div><div class="ar"></div>
+        <div class="st">Backup local<small>Recuperação rápida no próprio ambiente</small></div><div class="ar"></div>
+        <div class="st">Backup em nuvem<small>Cópia fora da infraestrutura local</small></div><div class="ar"></div>
+        <div class="st end">Proteção e recuperação<small>Continuidade da operação</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Duas camadas</span><h2>Perto para recuperar. Longe para proteger.</h2></div>
+      <div class="layers" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+        <div class="layer rv"><div class="ico"><svg><use href="#i-server"/></svg></div><div><h3>Backup local</h3><p class="muted" style="margin-top:8px">Recuperação e proteção de dados em infraestrutura local, com estratégias definidas de acordo com o ambiente e os recursos disponíveis.</p></div></div>
+        <div class="layer r rv"><div class="ico"><svg><use href="#i-cloud"/></svg></div><div><h3>Backup em nuvem</h3><p class="muted" style="margin-top:8px">Uma camada adicional de proteção, com cópias dos dados armazenadas em ambiente externo à infraestrutura local.</p></div></div>
+      </div>
+      <div class="split" style="margin-top:56px">
+        <div class="rv">
+          <h3 style="font-size:clamp(1.5rem,2.8vw,2.1rem);margin-bottom:18px">O que pode ser protegido</h3>
+          <div class="chips">
+            <span class="chip"><i class="dot"></i>Arquivos e documentos corporativos</span><span class="chip"><i class="dot"></i>Dados de servidores</span><span class="chip"><i class="dot"></i>Aplicações e bancos de dados, conforme arquitetura</span><span class="chip"><i class="dot"></i>Informações administrativas e operacionais</span><span class="chip"><i class="dot"></i>Documentos e arquivos compartilhados</span><span class="chip"><i class="dot"></i>Ambientes configurados para backup</span>
+          </div>
+          <p class="note">Frequência, retenção e escopo são definidos com você, conforme o ambiente e o contrato.</p>
+        </div>
+        <div class="video rv"><div class="vslot" data-video="backup" aria-label="Vídeo: backup"><div class="scan"></div><div class="spec"><div class="play"></div><b>Vídeo demonstrativo</b><span>Espaço reservado para o vídeo de backup.</span></div></div></div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ 6. CHECKLIST ============ -->
+<section class="sm-pg" id="checklist" aria-label="Checklist Inteligente de Abertura">
+  <div class="hero sub-hero">
+    <div class="gridbg"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">04 · Solução desenvolvida pela Proc</span>
+        <h2 class="h1x" style="margin:16px 0 0">Sua loja pronta para abrir. Antes de começar o atendimento.</h2>
+        <p class="lead">Automatize a verificação dos sistemas e equipamentos essenciais para que sua equipe identifique pendências antes que elas impactem o atendimento.</p>
+        <div class="btns"><a class="btn btn-red" data-wa="Olá! Quero automatizar a abertura das minhas lojas com o Checklist Inteligente da Proc.">Quero automatizar a abertura das minhas lojas</a></div>
+      </div>
+      <div class="dash rv" role="img" aria-label="Painel ilustrativo do checklist de abertura, com itens sendo verificados um a um">
+        <div class="dash-top"><b>Checklist de abertura · Loja 01</b><span>06:00</span><span class="dash-ill">Exemplo ilustrativo</span></div>
+        <div class="dash-prog"><i></i></div>
+        <ul>
+          <li data-ok="Disponível"><svg width="18" height="18"><use href="#i-pos"/></svg>PDV 01<span class="st"><i></i><span>Na fila</span></span></li>
+          <li data-ok="Disponível"><svg width="18" height="18"><use href="#i-pos"/></svg>PDV 02<span class="st"><i></i><span>Na fila</span></span></li>
+          <li data-ok="Normal"><svg width="18" height="18"><use href="#i-net"/></svg>Comunicação<span class="st"><i></i><span>Na fila</span></span></li>
+          <li data-ok="Verificação concluída"><svg width="18" height="18"><use href="#i-scale"/></svg>Balanças<span class="st"><i></i><span>Na fila</span></span></li>
+          <li data-ok="Disponível"><svg width="18" height="18"><use href="#i-server"/></svg>Servidor<span class="st"><i></i><span>Na fila</span></span></li>
+          <li data-ok="Verificado"><svg width="18" height="18"><use href="#i-db"/></svg>Backup<span class="st"><i></i><span>Na fila</span></span></li>
+          <li data-ok="Disponível"><svg width="18" height="18"><use href="#i-link"/></svg>Link<span class="st"><i></i><span>Na fila</span></span></li>
+        </ul>
+        <div class="dash-foot"><span><b data-count>0</b> de 7 itens verificados</span><span>Dados fictícios, para demonstração</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec alt">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">O problema</span>
+        <h2 style="margin:16px 0 20px">A falha que ninguém viu às 6h vira fila às 8h.</h2>
+        <p>Em um supermercado, a abertura exige que uma série de sistemas, equipamentos e serviços esteja funcionando corretamente.</p>
+        <p class="muted">Quando essa verificação depende só de conferências manuais, a equipe pode deixar passar uma falha, ou descobrir o problema quando a operação já começou. A Proc automatiza o checklist tecnológico de abertura, que roda todos os dias antes do expediente, normalmente entre 6h e 7h.</p>
+      </div>
+      <div class="video rv"><div class="vslot" data-video="checklist" aria-label="Vídeo: checklist de abertura"><div class="scan"></div><div class="spec"><div class="play"></div><b>Vídeo demonstrativo</b><span>Espaço reservado para o vídeo do checklist.</span></div></div></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">O que é verificado</span><h2>Cada item que a loja precisa para vender.</h2></div>
+      <div class="grid">
+        <div class="item rv"><div class="ico"><svg><use href="#i-pos"/></svg></div><h3>PDVs e equipamentos</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-scale"/></svg></div><h3>Balanças e cargas</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-net"/></svg></div><h3>Comunicação e conectividade</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-server"/></svg></div><h3>Servidores e aplicações</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-db"/></svg></div><h3>Backup</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-link"/></svg></div><h3>Links</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-bell"/></svg></div><h3>Alertas</h3></div>
+      </div>
+      <ol class="flow rv" style="margin-top:40px">
+        <li><b>01</b><strong>Verificação automática</strong></li><li><b>02</b><strong>Identificação de pendências</strong></li><li><b>03</b><strong>Visualização centralizada</strong></li><li><b>04</b><strong>Atuação preventiva</strong></li>
+      </ol>
+      <div class="btns rv" style="margin-top:40px"><a class="btn btn-red" data-wa="Olá! Quero automatizar a abertura das minhas lojas com o Checklist Inteligente da Proc.">Quero automatizar a abertura das minhas lojas</a></div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ 7. VISÃO COMPUTACIONAL ============ -->
+<section class="sm-pg" id="visao" aria-label="Visão Computacional e Video Analytics">
+  <div class="hero sub-hero">
+    <div class="gridbg"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">05 · Plataforma Proc</span>
+        <h2 class="h1x" style="margin:16px 0 0">Suas câmeras podem fazer muito mais do que gravar.</h2>
+        <p class="lead">Transformamos imagens em inteligência para sua rede. Visão computacional e IA para gerar dados sobre fluxo, clientes, veículos, segurança e processos operacionais.</p>
+        <div class="btns"><a class="btn btn-red" data-wa="Olá! Quero ver uma demonstração da Plataforma Proc de visão computacional para supermercados.">Quero ver uma demonstração</a><a class="btn btn-ghost" href="#aplicacoes">Ver aplicações</a></div>
+      </div>
+      <div class="cam rv" role="img" aria-label="Simulação de câmera em um corredor de supermercado, com pessoas detectadas e mapa de calor">
+        <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="hm"><stop offset="0" stop-color="#ff2a3d" stop-opacity=".7"/><stop offset=".45" stop-color="#ffc94d" stop-opacity=".28"/><stop offset="1" stop-color="#3fd0ff" stop-opacity="0"/></radialGradient>
+            <radialGradient id="hm2"><stop offset="0" stop-color="#ffc94d" stop-opacity=".45"/><stop offset="1" stop-color="#3fd0ff" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="640" height="400" fill="#0a1222"/>
+          <path d="M0 400L260 170h120L640 400z" fill="#0e1a33"/>
+          <path d="M0 0h250v170L0 400z" fill="#101e3b"/><path d="M640 0H390v170l250 230z" fill="#101e3b"/>
+          <g stroke="#1d2b4a" stroke-width="1.2"><path d="M0 70l250 50M0 150l250 25M0 240l250 -5M0 320l250-40M640 70L390 120M640 150l-250 25M640 240l-250-5M640 320l-250-40"/></g>
+          <g fill="#17305a"><rect x="40" y="90" width="22" height="30"/><rect x="80" y="100" width="18" height="24"/><rect x="140" y="112" width="14" height="20"/><rect x="560" y="88" width="24" height="30"/><rect x="500" y="100" width="18" height="24"/><rect x="40" y="250" width="26" height="40"/><rect x="580" y="250" width="26" height="40"/></g>
+          <ellipse class="heat" cx="330" cy="330" rx="190" ry="60" fill="url(#hm)"/>
+          <ellipse class="heat" cx="320" cy="220" rx="90" ry="26" fill="url(#hm2)"/>
+          <polygon points="210,290 430,290 470,360 170,360" fill="rgba(226,8,29,.08)" stroke="#ff2a3d" stroke-dasharray="6 5" stroke-width="1.4"/>
+          <text x="180" y="378" fill="#ff2a3d" font-family="ui-monospace,Consolas,monospace" font-size="11">ZONA · ÁREA PROMOCIONAL</text>
+          <g class="walk"><rect x="0" y="230" width="52" height="120" class="bbox"/><rect x="0" y="216" width="52" height="14" fill="#3fd0ff"/><text x="4" y="227" class="btag">PESSOA</text><circle cx="26" cy="252" r="11" fill="#2a3f68"/><rect x="12" y="266" width="28" height="72" rx="10" fill="#2a3f68"/></g>
+          <g class="walk b"><rect x="0" y="250" width="46" height="104" class="bbox"/><rect x="0" y="236" width="46" height="14" fill="#3fd0ff"/><text x="4" y="247" class="btag">PESSOA</text><circle cx="23" cy="270" r="10" fill="#2a3f68"/><rect x="10" y="283" width="26" height="62" rx="10" fill="#2a3f68"/></g>
+          <g class="walk c"><rect x="0" y="196" width="34" height="74" class="bbox r"/><rect x="0" y="182" width="58" height="14" fill="#ff2a3d"/><text x="4" y="193" class="btag" fill="#fff" style="fill:#fff">CARRINHO</text><rect x="4" y="220" width="26" height="22" rx="3" fill="none" stroke="#5a6f96" stroke-width="2"/></g>
+        </svg>
+        <div class="hud"><span><span class="rec">● REC</span> CAM 04 · CORREDOR</span><span>06/12 · 18:42</span></div>
+        <span class="dash-ill ill">Simulação ilustrativa</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec alt">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">O que está diante das câmeras</span>
+        <h2 style="margin:16px 0 20px">Centenas de situações acontecendo ao mesmo tempo.</h2>
+        <p>Pessoas circulando, filas se formando, mercadorias sendo movimentadas, veículos chegando, produtos sendo abastecidos e processos que precisam ser acompanhados todos os dias.</p>
+        <p class="muted">Boa parte dessas informações já está nas câmeras, mas é difícil transformá-las em indicadores e alertas. A Plataforma Proc usa algoritmos de visão computacional e IA para analisar imagens, identificar padrões, gerar informações e automatizar verificações.</p>
+      </div>
+      <div class="rv" style="padding:32px;border-radius:14px;border:1px solid rgba(226,8,29,.45);background:linear-gradient(160deg,rgba(226,8,29,.14),var(--navy-2))">
+        <span class="eyebrow">Tecnologia própria</span>
+        <p class="h" style="font-size:clamp(1.7rem,3.4vw,2.5rem);margin-top:14px">Transformamos as câmeras do supermercado em uma ferramenta de inteligência para gestão, segurança e operação.</p>
+        <p class="muted" style="margin-top:16px">Veja. Analise. Entenda. Decida. A plataforma organiza a informação; a decisão continua sendo da sua equipe.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="aplicacoes">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Cinco grupos de aplicação</span><h2>O que a plataforma entrega para o supermercado.</h2>
+        <div class="legend"><span><i></i>Disponível na plataforma, sujeito à câmera e ao ambiente</span><span><i class="a"></i>Aplicação customizável ou projeto sob avaliação</span></div>
+      </div>
+
+      <!-- 01 -->
+      <div class="panel" id="p1">
+        <span class="eyebrow">01 · Inteligência comercial e de marketing</span>
+        <div class="split">
+          <div class="rv">
+            <h3 style="font-size:clamp(1.7rem,3.2vw,2.5rem);margin-bottom:16px">Transforme o fluxo da loja em informação para vender melhor.</h3>
+            <p class="muted">O movimento do supermercado mostra o comportamento dos clientes, a eficiência dos setores, os horários de maior demanda e as oportunidades para melhorar a experiência de compra. A plataforma gera indicadores agregados de fluxo, circulação e permanência.</p>
+          </div>
+          <div class="search rv">
+            <div class="dash-top" style="padding:0 0 12px;border:0"><b>Fluxo por setor · hoje</b><span class="dash-ill">Dados ilustrativos</span></div>
+            <div class="bars">
+              <div class="bar"><span>Frente de caixas</span><span class="t"><i data-v="93"></i></span><em>93</em></div>
+              <div class="bar"><span>Padaria</span><span class="t"><i data-v="82"></i></span><em>82</em></div>
+              <div class="bar"><span>Hortifruti</span><span class="t"><i data-v="71"></i></span><em>71</em></div>
+              <div class="bar"><span>Açougue</span><span class="t"><i data-v="64"></i></span><em>64</em></div>
+              <div class="bar"><span>Área promocional</span><span class="t"><i data-v="57"></i></span><em>57</em></div>
+              <div class="bar"><span>Corredores</span><span class="t"><i data-v="48"></i></span><em>48</em></div>
+            </div>
+            <p class="note" style="margin-top:12px">Índice relativo de fluxo, 0 a 100. Exemplo para demonstração.</p>
+          </div>
+        </div>
+        <div class="sub rv">
+          <span class="eyebrow">Analytics de pessoas</span>
+          <h3 style="margin-top:12px">Quantas pessoas entram? Onde circulam? Quanto tempo permanecem?</h3>
+          <div class="chips">
+            <span class="chip"><i class="dot"></i>Contagem de pessoas</span><span class="chip"><i class="dot"></i>Fluxo por período</span><span class="chip"><i class="dot"></i>Circulação</span><span class="chip"><i class="dot"></i>Tempo de permanência</span><span class="chip"><i class="dot"></i>Mapas de calor</span><span class="chip"><i class="dot"></i>Horários de pico</span><span class="chip"><i class="dot"></i>Áreas de aglomeração</span><span class="chip"><i class="dot"></i>Análise de áreas de interesse</span><span class="chip"><i class="dot"></i>Comparação entre lojas</span><span class="chip"><i class="dot"></i>Comparação de períodos de campanha</span><span class="chip dim"><i class="dot"></i>Perfil estimado do público, em dados agregados</span>
+          </div>
+          <p class="note">Indicadores de clientes são agregados e anônimos, sem identificação individual. Estimativas de perfil são estimativas, não dados exatos.</p>
+        </div>
+        <div class="sub rv">
+          <span class="eyebrow">Gestão de filas</span>
+          <h3 style="margin-top:12px">Identifique filas e momentos de maior demanda.</h3>
+          <div class="chips">
+            <span class="chip"><i class="dot"></i>Contagem de pessoas na frente de caixas</span><span class="chip"><i class="dot"></i>Tamanho da fila</span><span class="chip"><i class="dot"></i>Alertas de aglomeração</span><span class="chip"><i class="dot"></i>Horários de maior concentração</span><span class="chip"><i class="dot"></i>Apoio à decisão de abrir caixas</span><span class="chip"><i class="dot"></i>Áreas de atendimento</span><span class="chip dim"><i class="dot"></i>Estimativa de tempo de espera</span>
+          </div>
+        </div>
+        <div class="sub rv">
+          <div class="split">
+            <div>
+              <span class="eyebrow">Analytics de veículos</span>
+              <h3 style="margin-top:12px">O estacionamento também gera inteligência.</h3>
+              <div class="chips">
+                <span class="chip"><i class="dot"></i>Contagem de veículos</span><span class="chip"><i class="dot"></i>Fluxo</span><span class="chip"><i class="dot"></i>Ocupação</span><span class="chip"><i class="dot"></i>Tempo de permanência</span><span class="chip"><i class="dot"></i>Leitura de placas (LPR)</span><span class="chip"><i class="dot"></i>Gestão de estacionamento</span><span class="chip"><i class="dot"></i>Veículos cadastrados</span><span class="chip"><i class="dot"></i>Alertas</span><span class="chip"><i class="dot"></i>Comparação entre períodos</span>
+              </div>
+              <p class="note">Leitura restrita à área do estacionamento do supermercado.</p>
+            </div>
+            <div class="search" aria-hidden="true">
+              <div class="dash-top" style="padding:0 0 12px;border:0"><b>Estacionamento · agora</b><span class="dash-ill">Ilustrativo</span></div>
+              <div class="stats"><div class="stat"><b>142</b><span>vagas ocupadas</span></div><div class="stat"><b>38<em>min</em></b><span>permanência média</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 -->
+      <div class="panel" id="p2">
+        <span class="eyebrow">02 · Videomonitoramento inteligente</span>
+        <div class="split">
+          <div class="rv">
+            <h3 style="font-size:clamp(1.7rem,3.2vw,2.5rem);margin-bottom:16px">Encontre o que aconteceu. Identifique eventos. Receba alertas.</h3>
+            <p class="muted">Quando uma ocorrência acontece, achar o momento exato na gravação é demorado. A plataforma amplia a pesquisa e a análise das imagens: sua equipe busca por características, identifica eventos e configura alertas conforme as necessidades da operação.</p>
+          </div>
+          <div class="search rv" aria-label="Exemplo de pesquisa inteligente">
+            <div class="q"><svg><use href="#i-search"/></svg><span class="chip">camiseta vermelha</span><span class="chip">boné</span><span class="chip">mochila</span><span class="muted" style="font-size:.8rem">· Cam 02, 04 · 14h–16h</span></div>
+            <div class="thumbs">
+              <div data-t="CAM 02 · 14:12"><svg viewBox="0 0 120 90"><rect x="46" y="18" width="28" height="64" fill="none" stroke="#3fd0ff"/><circle cx="60" cy="30" r="7" fill="#2a3f68"/><rect x="51" y="38" width="18" height="34" rx="5" fill="#a8232f"/></svg></div>
+              <div data-t="CAM 04 · 15:03"><svg viewBox="0 0 120 90"><rect x="40" y="14" width="30" height="68" fill="none" stroke="#3fd0ff"/><circle cx="55" cy="27" r="7" fill="#2a3f68"/><rect x="45" y="35" width="20" height="36" rx="5" fill="#a8232f"/></svg></div>
+              <div data-t="CAM 04 · 15:47"><svg viewBox="0 0 120 90"><rect x="56" y="20" width="26" height="60" fill="none" stroke="#3fd0ff"/><circle cx="69" cy="31" r="6" fill="#2a3f68"/><rect x="60" y="38" width="18" height="32" rx="5" fill="#a8232f"/></svg></div>
+            </div>
+            <p class="note" style="margin-top:10px">Exemplo ilustrativo de busca por características objetivas da cena.</p>
+          </div>
+        </div>
+        <div class="sub rv">
+          <span class="eyebrow">Pesquisa inteligente de pessoas</span>
+          <h3 style="margin-top:12px">Da característica ao momento exato.</h3>
+          <div class="chips">
+            <span class="chip"><i class="dot"></i>Cor da roupa</span><span class="chip"><i class="dot"></i>Tipo de vestimenta</span><span class="chip"><i class="dot"></i>Boné ou chapéu</span><span class="chip"><i class="dot"></i>Mochila, bolsa ou sacola</span><span class="chip dim"><i class="dot"></i>Objetos visíveis nas mãos</span><span class="chip"><i class="dot"></i>Data e horário</span><span class="chip"><i class="dot"></i>Câmera</span><span class="chip"><i class="dot"></i>Área</span>
+          </div>
+        </div>
+        <div class="sub rv">
+          <div class="split">
+            <div>
+              <span class="eyebrow">Identificação de veículos</span>
+              <h3 style="margin-top:12px">Placa, marca, modelo e cor.</h3>
+              <div class="chips">
+                <span class="chip"><i class="dot"></i>Placa</span><span class="chip"><i class="dot"></i>Marca</span><span class="chip"><i class="dot"></i>Modelo</span><span class="chip"><i class="dot"></i>Cor</span><span class="chip"><i class="dot"></i>Características visuais</span><span class="chip dim"><i class="dot"></i>Emblemas e logomarcas identificáveis</span><span class="chip"><i class="dot"></i>Data, horário e área</span>
+              </div>
+            </div>
+            <div class="search" style="display:grid;gap:14px;justify-items:start" aria-hidden="true">
+              <div class="dash-top" style="padding:0;border:0;width:100%"><b>Leitura de placa</b><span class="dash-ill">Ilustrativo</span></div>
+              <span class="plate"><i>BRASIL</i><b>ABC1D23</b></span>
+              <div class="chips"><span class="chip">Hatch</span><span class="chip">Prata</span><span class="chip">Entrada · 09:14</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="sub rv">
+          <span class="eyebrow">Alertas e monitoramento</span>
+          <h3 style="margin-top:12px">A plataforma avisa. Sua equipe decide.</h3>
+          <div class="chips">
+            <span class="chip"><i class="dot"></i>Eventos configurados</span><span class="chip"><i class="dot"></i>Acesso a áreas restritas</span><span class="chip"><i class="dot"></i>Movimentação fora do horário esperado</span><span class="chip"><i class="dot"></i>Permanência acima do parâmetro</span><span class="chip"><i class="dot"></i>Veículos cadastrados</span><span class="chip"><i class="dot"></i>Alertas em tempo real, quando configurados</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 -->
+      <div class="panel" id="p3">
+        <span class="eyebrow">03 · Inteligência operacional</span>
+        <div class="split">
+          <div class="rv">
+            <h3 style="font-size:clamp(1.7rem,3.2vw,2.5rem);margin-bottom:16px">Acompanhe o que acontece nas áreas de estoque e abastecimento.</h3>
+            <p class="muted">Contagem, movimentação e leitura visual de áreas configuradas, com alertas quando algo sai do esperado.</p>
+            <div class="chips" style="margin-top:22px">
+              <span class="chip"><i class="dot"></i>Estoque visual e contagem</span><span class="chip"><i class="dot"></i>Alerta de oscilação de estoque</span><span class="chip"><i class="dot"></i>Movimentação</span><span class="chip"><i class="dot"></i>Áreas de estoque</span><span class="chip"><i class="dot"></i>Leitura de displays e termômetros</span><span class="chip"><i class="dot"></i>Alertas</span><span class="chip"><i class="dot"></i>Áreas configuradas</span><span class="chip dim"><i class="dot"></i>Monitoramento de gôndolas</span><span class="chip dim"><i class="dot"></i>Possíveis faltas de produto</span><span class="chip dim"><i class="dot"></i>Abastecimento</span>
+            </div>
+            <p class="note">Gôndolas, ruptura e abastecimento dependem de avaliação de cada loja: posição das câmeras, iluminação e tipo de produto.</p>
+          </div>
+          <div class="video rv"><div class="vslot" data-video="visao" aria-label="Vídeo: visão computacional"><div class="scan"></div><div class="spec"><div class="play"></div><b>Vídeo demonstrativo</b><span>Espaço reservado para o vídeo da Plataforma Proc.</span></div></div></div>
+        </div>
+      </div>
+
+      <!-- 04 -->
+      <div class="panel" id="p4">
+        <span class="eyebrow">04 · Segurança e gestão de pessoas</span>
+        <div class="split">
+          <div class="rv">
+            <h3 style="font-size:clamp(1.7rem,3.2vw,2.5rem);margin-bottom:16px">Mais visibilidade sobre os processos e áreas da operação.</h3>
+            <p class="muted">O foco é a segurança operacional: quem entra em área restrita, se o EPI está em uso, se alguém permanece tempo demais numa câmara fria.</p>
+            <div class="chips" style="margin-top:22px">
+              <span class="chip"><i class="dot"></i>Entrada e saída em áreas configuradas</span><span class="chip"><i class="dot"></i>Controle de acesso por cadastro</span><span class="chip"><i class="dot"></i>Áreas restritas</span><span class="chip"><i class="dot"></i>Uso de EPIs</span><span class="chip"><i class="dot"></i>Câmaras frias: acesso e permanência</span><span class="chip"><i class="dot"></i>Circulação e permanência em áreas configuradas</span><span class="chip"><i class="dot"></i>Eventos configurados</span><span class="chip"><i class="dot"></i>Alertas</span>
+            </div>
+          </div>
+          <div class="caution rv"><svg><use href="#i-users"/></svg><div><b>Uso responsável.</b> As regras são definidas pelo supermercado, comunicadas à equipe e proporcionais à finalidade: segurança do trabalho e proteção de áreas, não vigilância individual. A IA apoia a decisão humana e não a substitui.</div></div>
+        </div>
+      </div>
+
+      <!-- 05 -->
+      <div class="panel" id="p5">
+        <span class="eyebrow">05 · Logística e mobilidade</span>
+        <div class="split">
+          <div class="rv">
+            <h3 style="font-size:clamp(1.7rem,3.2vw,2.5rem);margin-bottom:16px">Mais controle sobre o recebimento e a movimentação de mercadorias.</h3>
+            <div class="chips" style="margin-top:22px">
+              <span class="chip"><i class="dot"></i>Veículos nas docas</span><span class="chip"><i class="dot"></i>Identificação de placas</span><span class="chip"><i class="dot"></i>Registro visual de eventos</span><span class="chip"><i class="dot"></i>Controle de acesso</span><span class="chip"><i class="dot"></i>Movimentação</span><span class="chip"><i class="dot"></i>Permanência</span><span class="chip"><i class="dot"></i>Conferência de carga e descarga</span><span class="chip"><i class="dot"></i>Recebimento</span><span class="chip"><i class="dot"></i>Alertas</span>
+            </div>
+          </div>
+          <div class="search rv" aria-hidden="true">
+            <div class="dash-top" style="padding:0 0 12px;border:0"><b>Doca 2 · recebimento</b><span class="dash-ill">Ilustrativo</span></div>
+            <ul style="list-style:none;display:grid;gap:8px;font-size:.88rem">
+              <li style="display:flex;justify-content:space-between"><span>Chegada do veículo</span><span class="muted">07:42</span></li>
+              <li style="display:flex;justify-content:space-between"><span>Início da descarga</span><span class="muted">07:51</span></li>
+              <li style="display:flex;justify-content:space-between"><span>Volumes contados</span><span class="muted">36</span></li>
+              <li style="display:flex;justify-content:space-between"><span>Saída do veículo</span><span class="muted">08:29</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Soluções personalizadas</span><h2>Sua operação tem desafios específicos. Nossa tecnologia pode ser configurada para acompanhá-los.</h2>
+        <p class="lead">A Plataforma Proc é desenvolvida pela Proc. Isso permite criar, adaptar e evoluir algoritmos de acordo com as particularidades de cada operação, após avaliação de viabilidade.</p></div>
+      <div class="grid">
+        <div class="item rv"><div class="ico"><svg><use href="#i-eye"/></svg></div><h3>Eventos visuais específicos</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-cog"/></svg></div><h3>Processos e equipamentos</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-app"/></svg></div><h3>Áreas operacionais</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-bell"/></svg></div><h3>Alertas personalizados</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-link"/></svg></div><h3>Integrações com IoT e ERP</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-chart"/></svg></div><h3>Indicadores e dashboards</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-check"/></svg></div><h3>Verificações visuais automatizadas</h3></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-pulse"/></svg></div><h3>Displays e equipamentos, conforme viabilidade</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Infraestrutura existente</span><h2>Aproveite as câmeras que seu supermercado já tem.</h2>
+        <p class="lead">Sempre que tecnicamente possível, a plataforma trabalha com câmeras, DVRs e NVRs já instalados. Avaliamos o que pode ser aproveitado e definimos os analíticos adequados para cada área.</p></div>
+      <ol class="flow rv">
+        <li><b>01</b><strong>Avaliação das câmeras</strong><span>Posição, resolução e cobertura de cada área.</span></li>
+        <li><b>02</b><strong>Definição dos analíticos</strong><span>O que medir, onde e com qual finalidade.</span></li>
+        <li><b>03</b><strong>Implantação</strong><span>Configuração das áreas, regras e alertas.</span></li>
+        <li><b>04</b><strong>Acompanhamento e evolução</strong><span>Ajustes e novos analíticos com o tempo.</span></li>
+      </ol>
+      <div class="split" style="margin-top:48px">
+        <div class="rv" style="padding:32px;border:1px solid var(--line);border-radius:14px;background:rgba(11,23,48,.6)">
+          <h3 style="font-size:clamp(1.6rem,3vw,2.2rem)">Mais inteligência, aproveitando o que você já tem.</h3>
+          <p class="muted" style="margin-top:12px">Quando a infraestrutura permite, usamos as câmeras existentes, reduzindo a necessidade de novos equipamentos e acelerando a implantação.</p>
+          <div class="btns" style="margin-top:20px"><a class="btn btn-red" data-wa="Olá! Quero avaliar as câmeras do meu supermercado para usar a Plataforma Proc.">Quero avaliar minhas câmeras</a></div>
+        </div>
+        <div class="caution rv"><svg><use href="#i-alert"/></svg><div>
+          <b>Transparência sobre a tecnologia.</b> Nem todo analítico é compatível com toda câmera; precisão depende de posição, iluminação e ambiente. A IA gera indícios e alertas para apoiar sua equipe, não comprova fatos nem substitui a decisão humana.<br><br>
+          <b>LGPD.</b> O supermercado define finalidade, acesso e retenção dos dados. Reconhecimento facial só é usado quando habilitado, com cadastro prévio, finalidade definida e base legal adequada.
+        </div></div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ 8. QUEM SOMOS ============ -->
+<section class="sm-pg" id="quem-somos" aria-label="Quem Somos">
+  <div class="hero sub-hero">
+    <div class="hero-bg"><img src="/supermercados/img/sede.webp" alt=""></div>
+    <div class="wrap">
+      <span class="eyebrow">06 · Quem Somos</span>
+      <h2 class="h1x" style="margin:16px 0 0;max-width:20ch">Experiência, tecnologia e especialistas cuidando de operações que não podem parar.</h2>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">Nossa trajetória</span>
+        <p class="lead" style="margin-top:18px">Fundada em 2014, a Proc nasceu da experiência em infraestrutura de TI e hospedagem de ambientes corporativos, e evoluiu para desenvolver e entregar soluções tecnológicas para diferentes necessidades das empresas.</p>
+        <p class="muted" style="margin-top:14px">Hoje combinamos infraestrutura, cloud, segurança e visão computacional para apoiar operações que dependem da tecnologia todos os dias, com atuação orientada por segurança, disponibilidade, estabilidade e eficiência.</p>
+      </div>
+      <div class="timeline rv">
+        <div><b>2014</b><span class="muted">Início em Infraestrutura de TI e Hospedagem em Nuvem.</span></div>
+        <div><b>2019</b><span class="muted">Primeiros projetos de visão computacional.</span></div>
+        <div><b>Hoje</b><span class="muted">Datacenter próprio em Pato Branco (PR), Plataforma Proc e clientes no Brasil, com projetos no Paraguai, na Argentina e na Bolívia.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt">
+    <div class="wrap">
+      <div class="stats rv">
+        <div class="stat"><b>200<em>+</em></b><span>clientes atendidos</span></div>
+        <div class="stat"><b>2014</b><span>no mercado desde</span></div>
+        <div class="stat"><b>24/7</b><span>suporte em infraestrutura e nuvem</span></div>
+        <div class="stat"><b>4</b><span>países com clientes e projetos</span></div>
+      </div>
+      <div class="grid g3" style="margin-top:16px">
+        <div class="item rv"><div class="ico"><svg><use href="#i-server"/></svg></div><h3>Infraestrutura de TI</h3><p>Sustentação e governança de ambientes locais, em nuvem ou híbridos.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-cloud"/></svg></div><h3>Hospedagem em Nuvem</h3><p>Proc Cloud e Oracle Cloud Infrastructure, com gestão da nossa equipe.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-eye"/></svg></div><h3>Visão Computacional</h3><p>Plataforma Proc, tecnologia própria que transforma imagens em dados.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-users"/></svg></div><h3>Equipe especializada</h3><p>Times por área de atuação, não generalistas.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-pos"/></svg></div><h3>Supermercados</h3><p>Conhecimento da rotina de lojas, PDVs, balanças, cargas e matriz.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-layers"/></svg></div><h3>Sustentar · Proteger · Transformar</h3><p>Os três pilares que guiam cada projeto.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div class="photo rv" style="aspect-ratio:4/3"><img src="/supermercados/img/sede.webp" alt="Fachada da sede da PROC GROUP em Pato Branco, PR" loading="lazy"></div>
+      <div class="rv">
+        <span class="eyebrow">Onde estamos</span>
+        <h2 style="margin:16px 0 18px">Pato Branco, Paraná.</h2>
+        <p class="muted">Rua Caetano Munhoz da Rocha, 480 · Pato Branco / PR</p>
+        <div class="video" style="margin-top:22px"><div class="vslot" data-video="quem-somos" aria-label="Vídeo institucional"><div class="scan"></div><div class="spec"><div class="play"></div><b>Vídeo institucional</b><span>Espaço reservado para o vídeo da equipe e da estrutura.</span></div></div></div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ 9. SUPORTE ============ -->
+<section class="sm-pg" id="suporte" aria-label="Suporte Técnico 24/7">
+  <div class="hero sub-hero">
+    <div class="gridbg"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">07 · Suporte Técnico</span>
+        <h2 class="h1x" style="margin:16px 0 0">Sua operação não para. Nosso suporte está preparado para acompanhá-la.</h2>
+        <p class="lead">Sistemas, servidores, redes e aplicações precisam estar disponíveis em todos os momentos. A Proc oferece suporte técnico especializado e monitoramento contínuo dos ambientes de TI e de nuvem.</p>
+        <div class="btns"><a class="btn btn-red" data-wa="Olá! Vi a apresentação para supermercados e quero falar com a equipe Proc sobre suporte técnico.">Fale com a equipe Proc</a></div>
+      </div>
+      <div class="ring rv" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="none" stroke="#1d2b4a" stroke-width="2"/><circle cx="100" cy="100" r="74" fill="none" stroke="#1d2b4a" stroke-width="10"/><g class="spin"><circle cx="100" cy="100" r="74" fill="none" stroke="#E2081D" stroke-width="10" stroke-dasharray="120 345" stroke-linecap="round"/></g><g fill="#3fd0ff"><circle cx="100" cy="12" r="3"/><circle cx="188" cy="100" r="3"/><circle cx="100" cy="188" r="3"/><circle cx="12" cy="100" r="3"/></g></svg>
+        <div class="c24"><div><b>24/7</b><span>Infraestrutura e nuvem</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec alt">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Como acompanhamos</span><h2>Antes, durante e depois do incidente.</h2></div>
+      <div class="grid g3">
+        <div class="item rv"><div class="ico"><svg><use href="#i-pulse"/></svg></div><h3>Monitoramento</h3><p>Nossa equipe acompanha servidores, links, serviços e bancos de dados continuamente.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-cog"/></svg></div><h3>Gestão</h3><p>Administração dos ambientes, ativos e rotinas.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-shield"/></svg></div><h3>Prevenção</h3><p>Identificação de eventos e atuação antes que virem parada.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-headset"/></svg></div><h3>Atendimento técnico</h3><p>Por telefone, chat e WhatsApp, conforme o modelo contratado.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-alert"/></svg></div><h3>Gestão de incidentes</h3><p>Registro, tratamento e acompanhamento até a resolução.</p></div>
+        <div class="item rv"><div class="ico"><svg><use href="#i-trend"/></svg></div><h3>Evolução</h3><p>Recomendações para o ambiente crescer junto com a rede.</p></div>
+      </div>
+      <div class="split" style="margin-top:48px">
+        <div class="video rv"><div class="vslot" data-video="suporte" aria-label="Vídeo: suporte técnico"><div class="scan"></div><div class="spec"><div class="play"></div><b>Vídeo demonstrativo</b><span>Espaço reservado para o vídeo do suporte.</span></div></div></div>
+        <div class="rv">
+          <h3 style="font-size:clamp(1.6rem,3vw,2.2rem)">Já é cliente Proc?</h3>
+          <p class="muted" style="margin-top:12px">Fale direto com o suporte técnico pelo WhatsApp do suporte.</p>
+          <div class="contact" style="margin-top:20px"><a data-wa="Olá! Sou cliente Proc e preciso de suporte técnico." data-canal="suporte"><span class="ico"><svg><use href="#i-chat"/></svg></span><span><span>WhatsApp do suporte</span><b>+55 46 99123-0911</b></span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+
+
+<!-- ============ CONTATO (todas as páginas) ============ -->
+<section class="cta" id="contato" aria-label="Contato">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Fale com um especialista</span>
+      <h2 style="margin:16px 0 18px">Vamos conversar sobre a tecnologia das suas lojas.</h2>
+      <p class="lead">Conte o desafio da sua rede. Nossa equipe comercial indica por onde começar.</p>
+      <div class="btns" style="margin-top:26px"><a class="btn btn-red" data-wa="Olá! Vi a apresentação da Proc para supermercados e quero falar com um especialista.">Chamar no WhatsApp <svg class="arr" width="18" height="18"><use href="#i-arrow"/></svg></a><a class="btn btn-ghost" href="#solucoes">Ver soluções</a></div>
+    </div>
+    <div class="contact">
+      <a data-wa="Olá! Vi a apresentação da Proc para supermercados e quero falar com um especialista."><span class="ico"><svg><use href="#i-chat"/></svg></span><span><span>WhatsApp comercial</span><b>+55 46 99141-1324</b></span></a>
+      <a href="tel:+554632243532"><span class="ico"><svg><use href="#i-phone"/></svg></span><span><span>Telefone</span><b>+55 46 3224-3532</b></span></a>
+      <a href="mailto:comercial@procgroup.com.br?subject=Solu%C3%A7%C3%B5es%20para%20supermercados"><span class="ico"><svg><use href="#i-mail"/></svg></span><span><span>E-mail comercial</span><b>comercial@procgroup.com.br</b></span></a>
+      <a href="https://procgroup.com.br/" target="_blank" rel="noopener"><span class="ico"><svg><use href="#i-globe"/></svg></span><span><span>Site</span><b>procgroup.com.br</b></span></a>
+      <div class="qr"><img src="/supermercados/img/qr-site.svg" alt="QR Code para procgroup.com.br" width="96" height="96"><p>Aponte a câmera do celular para abrir o site oficial da PROC GROUP.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="/brand/logo-white.png" alt="PROC GROUP" width="110" height="35" style="height:35px;width:auto">
+    <p class="sig">Tecnologia que acompanha o ritmo do supermercado.<br><span>Proc Group. Tecnologia para manter sua operação segura, estável e inteligente.</span></p>
+    <small>Proc Especialistas em Infraestrutura de TI Ltda · Pato Branco / PR<br>Telas, painéis e números marcados como ilustrativos são exemplos de demonstração.</small>
+  </div>
+</footer>
+</div>
