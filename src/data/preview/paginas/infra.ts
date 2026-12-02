@@ -108,7 +108,7 @@ export const infra: Pagina = {
           ],
           depois: ["Quando algum problema é identificado, a equipe recebe o alerta para atuar antes que a falha chegue ao cliente."],
           fecho: ["A loja abre. A operação começa. A tecnologia já foi conferida."],
-          href: "/supermercados/",
+          href: "/tecnologia-para-supermercados",
           hrefLabel: "Ver as soluções da Proc para supermercados",
         },
         {

@@ -1,0 +1,85 @@
+---
+/**
+ * Tecnologia para Supermercados: a versão indexável da experiência comercial
+ * de /supermercados/ (que continua noindex, como peça de venda por link).
+ * Conteúdo em src/data/preview/paginas/supermercados.ts.
+ *
+ * Reaproveita as seções de Visão Computacional (Hero, Processo, Aplicacao,
+ * Manifesto) sobre a base de src/styles/aproc.css, para ficar no mesmo padrão
+ * das páginas de área. Só existe em português: está em SINGLE_VERSION_PREFIXES.
+ */
+import "../styles/aproc.css";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { navPreview } from "../data/preview/ajustes";
+import { supermercados } from "../data/preview/paginas/supermercados";
+import Hero from "../components/visao/Hero.astro";
+import Processo from "../components/visao/Processo.astro";
+import Aplicacao from "../components/visao/Aplicacao.astro";
+import Manifesto from "../components/visao/Manifesto.astro";
+import fotoInfra from "../assets/images/solucoes/hero-infraestrutura-de-ti.jpg";
+
+const [operacao, infra, checklist, erp, backup, visao, video, bastidor, cameras, suporte, fecho] = supermercados.blocos;
+
+const SITE = "https://procgroup.com.br";
+const URL_PAGINA = `${SITE}/tecnologia-para-supermercados/`;
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Tecnologia para supermercados",
+    serviceType: "Infraestrutura de TI, hospedagem de ERP em nuvem, backup e visão computacional para supermercados",
+    audience: { "@type": "BusinessAudience", name: "Redes supermercadistas" },
+    areaServed: { "@type": "Country", name: "Brasil" },
+    url: URL_PAGINA,
+    provider: { "@type": "Organization", name: "Proc Group", url: SITE },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Início", item: `${SITE}/` },
+      { "@type": "ListItem", position: 2, name: "Soluções", item: `${SITE}/solucoes/` },
+      { "@type": "ListItem", position: 3, name: "Tecnologia para supermercados", item: URL_PAGINA },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Tecnologia e TI para supermercados"
+  description="Infraestrutura de TI, hospedagem do ERP em nuvem, backup, checklist de abertura de loja e visão computacional para redes supermercadistas. Suporte 24/7."
+  nav={navPreview()}
+  schema={schema}
+>
+  <Hero hero={supermercados.hero} foto={fotoInfra} alt="Corredor de datacenter com racks de servidores iluminados" />
+  <Processo bloco={operacao} iconesItens={["erp", "carrinho", "medidor", "rede", "servidores", "globo"]} iconesFluxo={[]} />
+  <Processo
+    bloco={infra}
+    escura
+    iconesItens={["camadas", "servidores", "rede", "firewall", "escudo", "cadeado", "nuvemBackup", "monitor", "computador", "selo", "suporte"]}
+    iconesFluxo={[]}
+  />
+  <Processo
+    bloco={checklist}
+    iconesItens={["carrinho", "caixas", "medidor", "rede", "globo", "servidores", "aplicativo", "nuvemBackup"]}
+    iconesFluxo={["checklist", "lupa", "monitor", "escudo"]}
+  />
+  <Processo
+    bloco={erp}
+    escura
+    iconesItens={["crescimento", "relogio", "escudo", "camadas", "monitor", "nuvemBackup", "engrenagem", "suporte"]}
+    iconesFluxo={["nivel", "modulos", "engrenagem", "monitor", "cadeado", "nuvemBackup", "suporte", "crescimento"]}
+  />
+  <Processo bloco={backup} iconesFluxo={["arquivo", "servidores", "nuvem", "escudo"]} />
+  <Aplicacao bloco={visao} cena="fluxoPessoas" tom="alt" />
+  <Aplicacao bloco={video} cena="pesquisaPessoas" tom="escura" invertido />
+  <Aplicacao bloco={bastidor} cena="estoque" />
+  <Aplicacao bloco={cameras} cena="aproveitamento" tom="alt" invertido />
+  <Processo bloco={suporte} escura iconesItens={["monitor", "engrenagem", "escudo", "suporte", "sino", "crescimento"]} iconesFluxo={[]} />
+  <Manifesto bloco={fecho} />
+</BaseLayout>
+
+<script>
+  import { montarCenas } from "../scripts/aprocCenas";
+  montarCenas();
+</script>

@@ -9,12 +9,18 @@
  * Texto: o hero de visao.ts, sem alteração. O hero do documento não tem CTA.
  */
 import { Picture } from "astro:assets";
-import foto from "../../assets/images/solucoes/hero-ia-industrial.jpg";
+import fotoPadrao from "../../assets/images/solucoes/hero-ia-industrial.jpg";
+import type { ImageMetadata } from "astro";
+
+const ALT_PADRAO = "Linha de produção com peças na esteira, cada uma marcada por um quadro de detecção da câmera";
 
 interface Props {
   hero: { eyebrow: string; titulo: string; lead?: string };
+  /** Outra foto no quadro (página de Supermercados). Sem ela, a da linha de produção. */
+  foto?: ImageMetadata;
+  alt?: string;
 }
-const { hero } = Astro.props;
+const { hero, foto = fotoPadrao, alt = ALT_PADRAO } = Astro.props;
 ---
 
 <section class="ap-secao escura hero" data-cena>
@@ -32,7 +38,7 @@ const { hero } = Astro.props;
           formats={["avif", "webp"]}
           widths={[640, 960, 1376]}
           sizes="(max-width: 900px) 100vw, 50vw"
-          alt="Linha de produção com peças na esteira, cada uma marcada por um quadro de detecção da câmera"
+          alt={alt}
           loading="eager"
           fetchpriority="high"
           class="foto-img"

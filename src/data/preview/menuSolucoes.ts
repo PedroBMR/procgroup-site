@@ -112,7 +112,7 @@ export function montarMenuSolucoes(blocos: BlocoMenu[], L: (href: string) => str
       imagem: imgCidade,
     },
     ctas: [
-      { titulo: "Supermercados", descricao: "Soluções para redes supermercadistas", href: L("/supermercados/"), icone: "carrinho" },
+      { titulo: "Supermercados", descricao: "Soluções para redes supermercadistas", href: L("/tecnologia-para-supermercados"), icone: "carrinho" },
       { titulo: "Conheça a Proc", descricao: "Nossa experiência", href: L("/a-proc"), icone: "predio" },
       { titulo: "Fale com Vendas", descricao: "Converse com nossa equipe", href: L("/contato"), icone: "conversa" },
       { titulo: "Parcerias", descricao: "Cresça junto com a Proc", href: L("/parcerias"), icone: "parceria" },
