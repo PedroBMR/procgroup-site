@@ -25,6 +25,8 @@ export interface Card {
   fecho?: string[];
   /** Card que leva a outro lugar da página ou do site. */
   href?: string;
+  /** Texto do link para `href`, onde o card não é clicável inteiro (abas de Infra). */
+  hrefLabel?: string;
 }
 
 export interface Formulario {

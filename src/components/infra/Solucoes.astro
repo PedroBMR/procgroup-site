@@ -19,6 +19,7 @@
  * outros serviços, sem alteração.
  */
 import MenuIcon from "../MenuIcon.astro";
+import { withBase } from "../../utils/url";
 import { ICONES_MENU, type NomeIconeMenu } from "../../data/iconesMenu";
 import type { Bloco, Card } from "../../data/preview/blocos";
 
@@ -121,6 +122,9 @@ const CENAS: Record<string, string> = {
             )}
             {a.card.depois?.map((p) => <p class="p">{p}</p>)}
             {a.card.fecho?.map((p) => <p class="fecho">{p}</p>)}
+            {a.card.href && a.card.hrefLabel && (
+              <a class="saiba" href={withBase(a.card.href)}>{a.card.hrefLabel} <MenuIcon nome="seta" /></a>
+            )}
           </div>
         ))}
       </div>
@@ -217,6 +221,10 @@ const CENAS: Record<string, string> = {
   .check li { position: relative; padding-left: 26px; font-size: var(--fs-sm); line-height: 1.5; color: var(--color-text); }
   .check li::before { content: ""; position: absolute; left: 2px; top: 0.45em; width: 12px; height: 7px; border-left: 2px solid var(--red-600); border-bottom: 2px solid var(--red-600); transform: rotate(-45deg); }
   .fecho { margin-top: var(--space-6); font-family: var(--font-display); font-weight: 800; font-size: var(--fs-lg); text-transform: uppercase; line-height: var(--lh-snug); color: var(--color-text); }
+
+  .saiba { display: inline-flex; align-items: center; gap: 0.5em; margin-top: var(--space-6); font-weight: 700; color: var(--color-primary); text-decoration: none; }
+  .saiba:hover { text-decoration: underline; }
+  .saiba :global(svg) { width: 1em; height: 1em; }
 
   @media (max-width: 960px) {
     .abas { grid-template-columns: 1fr; }
