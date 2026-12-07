@@ -109,8 +109,31 @@ const politica = localizePath("/politica-de-privacidade", lang);
     return HOSTS_DE_PRODUCAO.includes(location.hostname);
   }
 
+  // Contador próprio (painel em pedrobortot.com.br/painel), no mesmo aceite do GA.
+  // data-aviso="site": ele não mostra aviso seu e para de medir quando a tag sai da página.
+  const CONTADOR = "contador-coleta";
+  function ligarContador(): void {
+    if (document.getElementById(CONTADOR)) return;
+    const s = document.createElement("script");
+    s.id = CONTADOR;
+    s.src = "https://dados.pedrobortot.com.br/a.js";
+    s.dataset.site = "procgroup.com.br";
+    s.dataset.aviso = "site";
+    document.body.appendChild(s);
+  }
+
+  function desligarContador(): void {
+    document.getElementById(CONTADOR)?.remove();
+    try {
+      localStorage.removeItem("medicao_id");
+    } catch {
+      // Sem armazenamento não havia número guardado.
+    }
+  }
+
   function ligarGA(id: string): void {
     if (!medirAqui()) return;
+    ligarContador();
     w[`ga-disable-${id}`] = false;
 
     if (gaCarregado) {
@@ -145,6 +168,7 @@ const politica = localizePath("/politica-de-privacidade", lang);
   }
 
   function desligarGA(id: string): void {
+    desligarContador();
     w[`ga-disable-${id}`] = true;
     w.gtag?.("consent", "update", { analytics_storage: "denied" });
     apagarCookiesGA();
