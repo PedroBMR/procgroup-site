@@ -151,6 +151,12 @@ const organizationSchema = {
     addressRegion: "PR",
     addressCountry: "BR",
   },
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    opens: "08:30",
+    closes: "18:00",
+  },
   areaServed: [
     { "@type": "City", name: "Pato Branco" },
     { "@type": "State", name: "Paraná" },
