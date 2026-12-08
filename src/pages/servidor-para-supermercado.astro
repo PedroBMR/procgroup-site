@@ -1,0 +1,27 @@
+---
+/**
+ * Página de busca do plano PE 2027 (supermercados). Conteúdo em
+ * src/data/supermercados/servidor.ts; casca e desenho do molde genérico
+ * (PaginaPreview + Secoes). Só existe em português (SINGLE_VERSION_PREFIXES).
+ */
+import PaginaPreview from "../components/preview/PaginaPreview.astro";
+import { servidor } from "../data/supermercados/servidor";
+
+const SITE = "https://procgroup.com.br";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Servidor e hospedagem de ERP para supermercados",
+  audience: { "@type": "BusinessAudience", name: "Supermercados" },
+  areaServed: { "@type": "State", name: "Paraná" },
+  url: `${SITE}/servidor-para-supermercado/`,
+  provider: { "@type": "Organization", name: "Proc Group", url: SITE },
+};
+---
+
+<PaginaPreview
+  pagina={servidor}
+  title="Servidor para supermercado: ERP em nuvem em Pato Branco"
+  description="O ERP do supermercado em nuvem, com datacenter próprio em Pato Branco (PR), backup local e em nuvem e equipe que acompanha o ambiente 24/7."
+  schema={schema}
+/>

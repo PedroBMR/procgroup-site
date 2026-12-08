@@ -11,7 +11,7 @@ import type { Pagina } from "../blocos";
 export const nuvem: Pagina = {
   hero: {
     eyebrow: "Hospedagem em Nuvem",
-    titulo: "Hospede seu ambiente na nuvem. Mantenha sua operação mais segura, disponível e escalável.",
+    titulo: "Servidor em nuvem para empresas, com datacenter próprio em Pato Branco.",
     lead: "Hospedar um sistema em nuvem é muito mais do que apenas disponibilizar um servidor.",
   },
   blocos: [

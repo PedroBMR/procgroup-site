@@ -1,0 +1,27 @@
+---
+/**
+ * Página de busca do plano PE 2027 (supermercados). Conteúdo em
+ * src/data/supermercados/cpd.ts; casca e desenho do molde genérico
+ * (PaginaPreview + Secoes). Só existe em português (SINGLE_VERSION_PREFIXES).
+ */
+import PaginaPreview from "../components/preview/PaginaPreview.astro";
+import { cpd } from "../data/supermercados/cpd";
+
+const SITE = "https://procgroup.com.br";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "CPD terceirizado para supermercados",
+  audience: { "@type": "BusinessAudience", name: "Supermercados" },
+  areaServed: { "@type": "State", name: "Paraná" },
+  url: `${SITE}/cpd-terceirizado-para-supermercados/`,
+  provider: { "@type": "Organization", name: "Proc Group", url: SITE },
+};
+---
+
+<PaginaPreview
+  pagina={cpd}
+  title="CPD terceirizado para supermercados no Paraná"
+  description="Servidor, rede, PDV, balança e link entre lojas sob os cuidados de uma equipe em Pato Branco, com o ambiente acompanhado 24/7 e checklist de abertura da loja."
+  schema={schema}
+/>

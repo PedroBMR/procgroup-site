@@ -1,0 +1,27 @@
+---
+/**
+ * Página de busca do plano PE 2027 (supermercados). Conteúdo em
+ * src/data/supermercados/recebimento.ts; casca e desenho do molde genérico
+ * (PaginaPreview + Secoes). Só existe em português (SINGLE_VERSION_PREFIXES).
+ */
+import PaginaPreview from "../components/preview/PaginaPreview.astro";
+import { recebimento } from "../data/supermercados/recebimento";
+
+const SITE = "https://procgroup.com.br";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Recebimento de mercadorias com vídeo para supermercados",
+  audience: { "@type": "BusinessAudience", name: "Supermercados" },
+  areaServed: { "@type": "State", name: "Paraná" },
+  url: `${SITE}/recebimento-de-mercadorias-com-video/`,
+  provider: { "@type": "Organization", name: "Proc Group", url: SITE },
+};
+---
+
+<PaginaPreview
+  pagina={recebimento}
+  title="Recebimento de mercadorias com vídeo e IA na doca"
+  description="Câmeras com IA na doca do supermercado: chegada do veículo, leitura de placa, tempo de permanência e conferência de carga e descarga. Aproveita câmeras compatíveis."
+  schema={schema}
+/>

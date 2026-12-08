@@ -133,12 +133,14 @@ const xDefault = semAlternativaDeIdioma ? null : new URL(localePath(logical, def
 
 const organizationSchema = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  // ProfessionalService é um LocalBusiness: dá ao Google a cidade e a área
+  // atendida, que é o que conta na busca local.
+  "@type": ["Organization", "ProfessionalService"],
   name: "Proc Group",
   url: siteUrl,
   logo: `${siteUrl}/brand/mark-red.webp`,
   description:
-    "Plataforma de Inteligência Artificial, Visão Computacional e Infraestrutura de TI para cidades, empresas e indústrias.",
+    "Suporte e infraestrutura de TI, servidor em nuvem com datacenter próprio em Pato Branco e visão computacional para empresas do Paraná.",
   foundingDate: "2014",
   email: "comercial@procgroup.com.br",
   telephone: "+55-46-3224-3532",
@@ -149,6 +151,10 @@ const organizationSchema = {
     addressRegion: "PR",
     addressCountry: "BR",
   },
+  areaServed: [
+    { "@type": "City", name: "Pato Branco" },
+    { "@type": "State", name: "Paraná" },
+  ],
   sameAs: socialProfiles.map((s) => s.href),
 };
 

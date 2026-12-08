@@ -13,11 +13,12 @@ interface Props {
   pagina: Pagina;
   title: string;
   description: string;
+  schema?: Record<string, unknown> | Record<string, unknown>[];
 }
-const { pagina, title, description } = Astro.props;
+const { pagina, title, description, schema } = Astro.props;
 ---
 
-<BaseLayout title={title} description={description} nav={navPreview()}>
+<BaseLayout title={title} description={description} schema={schema} nav={navPreview()}>
   <section class="hero-page">
     <div class="container">
       <p class="eyebrow">{pagina.hero.eyebrow}</p>

@@ -107,7 +107,11 @@ export default defineConfig({
       filter: (page) =>
         !page.includes('/404') &&
         !page.endsWith('/evento/') &&
-        !page.includes('/preview/'),
+        !page.includes('/preview/') &&
+        // Blog EN/ES é o mesmo texto PT com o menu traduzido (canonical aponta
+        // para o PT), e as áreas antigas em EN/ES não existem mais em PT.
+        !/\/(en|es)\/blog\//.test(page) &&
+        !/\/(en|es)\/solucoes\/(ambientes-inteligentes|ia-industrial|infraestrutura-de-ti)/.test(page),
     })] : []),
   ],
   image: {

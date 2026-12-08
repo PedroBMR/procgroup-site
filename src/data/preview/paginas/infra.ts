@@ -10,7 +10,7 @@ import type { Pagina } from "../blocos";
 export const infra: Pagina = {
   hero: {
     eyebrow: "Infraestrutura de TI",
-    titulo: "Infraestrutura preparada para operações críticas que não podem parar.",
+    titulo: "Suporte e infraestrutura de TI para empresas em Pato Branco e região.",
     lead: "A base tecnológica para sua empresa operar com segurança, estabilidade e performance.",
   },
   blocos: [

@@ -28,7 +28,7 @@ import type { Pagina } from "../blocos";
 export const visao: Pagina = {
   hero: {
     eyebrow: "Visão Computacional e Vídeo Analytics",
-    titulo: "Transformamos imagens em dados para ajudar sua empresa a tomar decisões precisas e assertivas.",
+    titulo: "Visão computacional para empresas: câmeras com IA que contam, leem placas e medem a operação.",
     lead: "Desenvolvemos uma plataforma própria para criar sistemas avançados de videomonitoramento para apoio a decisões precisas e assertivas em ambientes corporativos e industriais.",
   },
   blocos: [

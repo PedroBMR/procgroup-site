@@ -234,14 +234,14 @@ export const areas: Area[] = [
     slug: "hospedagem-em-nuvem",
     nome: "Hospedagem em Nuvem",
     menuNome: "Hospedagem em nuvem",
-    tagline: nuvem.hero.titulo,
+    tagline: "Hospede seu ambiente na nuvem. Mantenha sua operação mais segura, disponível e escalável.",
     solucoes: titulosDe("/hospedagem-em-nuvem"),
   },
   {
     slug: "visao-computacional",
     nome: "Visão Computacional e Vídeo Analytics",
     menuNome: "Visão Computacional e Vídeo Analytics",
-    tagline: visao.hero.titulo,
+    tagline: "Transformamos imagens em dados para ajudar sua empresa a tomar decisões precisas e assertivas.",
     solucoes: titulosDe("/visao-computacional"),
   },
 ];

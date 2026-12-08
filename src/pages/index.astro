@@ -18,13 +18,30 @@ import { oQueFazemos, navPreview } from "../data/preview/ajustes";
 ---
 
 <BaseLayout
-  title="Tecnologia para operações críticas"
-  description="Infraestrutura de TI, hospedagem em nuvem e visão computacional com IA para empresas que não podem parar."
+  title="TI, nuvem e câmeras com IA em Pato Branco, PR"
+  description="Suporte e infraestrutura de TI, servidor em nuvem com datacenter em Pato Branco e câmeras com IA para empresas do Paraná. Mais de 200 clientes."
   nav={navPreview()}
 >
   <HeroCarrossel />
 
   <CardsEcossistema />
+
+  <section class="section onde" aria-labelledby="onde-titulo">
+    <div class="container onde-inner" data-reveal>
+      <h2 id="onde-titulo">TI, nuvem e câmeras com IA, com equipe em Pato Branco</h2>
+      <p>
+        A Proc Group atende empresas de Pato Branco e do Sudoeste do Paraná desde 2014, em três frentes: <a href={withBase("/infraestrutura-de-ti")}>suporte e infraestrutura de TI</a> (servidores, rede,
+        firewall e backup, com o ambiente acompanhado 24/7), <a href={withBase("/hospedagem-em-nuvem")}>servidor em nuvem</a> num datacenter próprio em Pato Branco,
+        onde roda o sistema de gestão da empresa, e <a href={withBase("/visao-computacional")}>visão computacional</a>: câmeras com IA que contam pessoas e
+        produção e leem placas, com equipamentos locados.
+      </p>
+      <p>
+        Supermercados têm <a href={withBase("/tecnologia-para-supermercados")}>uma página própria</a>, com a TI
+        e o CPD da loja, o servidor do ERP e do PDV e o fluxo de clientes por horário. O atendimento é presencial
+        na região e remoto quando o problema permite.
+      </p>
+    </div>
+  </section>
 
   <section class="section fecho">
     <div class="container fecho-inner" data-reveal>
@@ -38,6 +55,12 @@ import { oQueFazemos, navPreview } from "../data/preview/ajustes";
 </BaseLayout>
 
 <style>
+  .onde { background: var(--color-bg); padding-block: var(--space-16) 0; }
+  .onde-inner { max-width: 72ch; }
+  .onde-inner h2 { font-size: var(--fs-2xl); }
+  .onde-inner p { margin-top: var(--space-5); color: var(--color-text-muted); line-height: 1.7; }
+  .onde-inner a { color: var(--color-text); text-decoration: underline; text-decoration-color: var(--red-500); text-underline-offset: 3px; }
+  .onde-inner a:hover, .onde-inner a:focus-visible { color: var(--red-500); }
   .fecho { position: relative; text-align: center; padding-block: var(--space-16) var(--space-24); background: var(--color-bg); }
   /* Fim do fluxo da página: o trilho dos cards desce e termina num ponto, a decisão. */
   .fecho-inner::before {
