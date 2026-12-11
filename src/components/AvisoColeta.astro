@@ -112,9 +112,17 @@ const politica = localizePath("/politica-de-privacidade", lang);
   // Contador próprio (painel em pedrobortot.com.br/painel), no mesmo aceite do GA.
   // data-aviso="site": ele não mostra aviso seu e para de medir quando a tag sai da página.
   const CONTADOR = "contador-coleta";
+  let contador: HTMLScriptElement | null = null;
   function ligarContador(): void {
     if (document.getElementById(CONTADOR)) return;
+    // Aceite de novo na mesma página: a mesma tag volta e o contador segue de onde parou.
+    // Uma tag nova rodaria o script outra vez e contaria a visita em dobro.
+    if (contador) {
+      document.body.appendChild(contador);
+      return;
+    }
     const s = document.createElement("script");
+    contador = s;
     s.id = CONTADOR;
     s.src = "https://dados.pedrobortot.com.br/a.js";
     s.dataset.site = "procgroup.com.br";
